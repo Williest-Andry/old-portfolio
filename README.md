@@ -26,8 +26,6 @@
 
 **Mon approche** : concevoir des architectures simples et propres, écrire du code maintenable et livrer des interfaces utilisables. Je maîtrise aussi bien la construction d'une API REST sécurisée que l'intégration côté frontend avec des outils modernes.
 
-**[Télécharger mon CV (PDF)](https://drive.google.com/file/d/1xsc87H3w37evb_sMPgTFVEOgg4GPgiHN/view?usp=sharing)**
-
 - E-mail : [williestnyainaandry@gmail.com](mailto:williestnyainaandry@gmail.com)
 - Téléphone : [+261 32 87 774 77](tel:+261328777477)
 - LinkedIn : [linkedin.com/in/williest-andry](https://www.linkedin.com/in/williest-andry)
